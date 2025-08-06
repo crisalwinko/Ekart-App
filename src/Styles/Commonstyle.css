@@ -1,0 +1,87 @@
+
+
+.cls-button {
+    width: 100%;
+    padding: 14px;
+    background-color:#FF7F50;
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 4px;
+    margin-top: 12px;
+    cursor: pointer;
+  }
+  .cls-button:hover {
+    background-color:#282c34;
+    color: white;
+  }
+
+  .cls-textbox {
+    width: 100%;
+    margin-bottom: 16px;
+    padding: 14px;
+    background: #333;
+    border: none;
+    border-radius: 4px;
+    color: white;
+  }
+
+/* Centering the error message on the page */
+.error-message {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #f44336; /* Red color for error */
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  opacity: 0; /* Initially invisible */
+  visibility: hidden; /* Hide from the DOM */
+  transition: opacity 2s ease-in, visibility 2s ease-in;
+  text-align: center;
+  width: 20%;
+}
+
+.Success-message {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #034709; /* Red color for error */
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  opacity: 0; /* Initially invisible */
+  visibility: hidden; /* Hide from the DOM */
+  transition: opacity 2s ease-in, visibility 2s ease-in;
+  text-align: center;
+  width: 20%;
+}
+
+/* Fade-in error animation */
+.fade-in {
+  opacity: 1;
+  visibility: visible;
+}
+
+.cls-icons{
+    color: white;
+    background-color: black;
+    /* border-color: black; */
+    /* border-left-color: limegreen; */
+    border-block: none;
+    border-left-style: none;
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+  height: 13px;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

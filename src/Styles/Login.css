@@ -30,7 +30,7 @@
     font-size: 32px;
   }
 
-  .login-container input {
+  /* .cls-textbox {
     width: 100%;
     margin-bottom: 16px;
     padding: 14px;
@@ -38,9 +38,9 @@
     border: none;
     border-radius: 4px;
     color: white;
-  }
+  } */
 
-  .login-container .loginbtn {
+  /* .login-container .loginbtn {
     width: 100%;
     padding: 14px;
     background-color:#FF7F50;
@@ -54,7 +54,7 @@
   .login-container .loginbtn:hover {
     background-color:#282c34;
     color: white;
-  }
+  } */
 
   .login-container .help {
     display: flex;
